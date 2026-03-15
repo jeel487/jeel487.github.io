@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chemical Engineering Portfolio</title>
+    <style>
+        /* Base Styles */
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 0;
+            color: #333;
+            line-height: 1.6;
+            background-color: #f9fbfd;
+        }
+        h1, h2, h3 {
+            color: #1a365d;
+        }
+        a {
+            text-decoration: none;
+            color: #2b6cb0;
+        }
+        a:hover {
+            text-decoration: underline;
+        }
+        
+        /* Layout & Container */
+        .container {
+            width: 85%;
+            max-width: 1100px;
+            margin: auto;
+            padding: 20px 0;
+        }
+
+        /* Header / Hero Section */
+        header {
+            background-color: #1a365d;
+            color: white;
+            padding: 80px 0;
+            text-align: center;
+        }
+        header h1 {
+            color: white;
+            font-size: 2.8rem;
+            margin-bottom: 10px;
+        }
+        header p {
+            font-size: 1.2rem;
+            font-weight: 300;
+            max-width: 600px;
+            margin: 0 auto 20px auto;
+        }
+        .btn {
+            display: inline-block;
+            background-color: #3182ce;
+            color: white;
+            padding: 10px 20px;
+            border-radius: 5px;
+            font-weight: bold;
+            margin-top: 15px;
+        }
+        .btn:hover {
+            background-color: #2b6cb0;
+            text-decoration: none;
+        }
+
+        /* Sections */
+        section {
+            padding: 60px 0;
+            border-bottom: 1px solid #e2e8f0;
+        }
+        .section-title {
+            text-align: center;
+            font-size: 2rem;
+            margin-bottom: 40px;
+        }
+
+        /* Grid for Projects & Skills */
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+        }
+
+        /* Project Cards */
+        .card {
+            background: white;
+            padding: 25px;
+            border-radius: 8px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+            border-top: 4px solid #3182ce;
+        }
+        .card h3 {
+            margin-top: 0;
+            font-size: 1.3rem;
+        }
+        .card .tech-stack {
+            font-size: 0.85rem;
+            color: #718096;
+            font-weight: bold;
+            margin-bottom: 15px;
+            display: block;
+        }
+
+        /* Skills Tags */
+        .skills-container {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            justify-content: center;
+        }
+        .skill-tag {
+            background-color: #edf2f7;
+            color: #2d3748;
+            padding: 8px 15px;
+            border-radius: 20px;
+            font-size: 0.9rem;
+            font-weight: 600;
+        }
+
+        /* Footer */
+        footer {
+            background-color: #1a365d;
+            color: white;
+            text-align: center;
+            padding: 30px 0;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="container">
+            <h1>[Your Name]</h1>
+            <p>Third-Year Chemical Engineering Student | Specializing in Process Design, Mass Transfer, & Reaction Engineering</p>
+            <a href="#contact" class="btn">Get in Touch</a>
+        </div>
+    </header>
+
+    <section id="about" class="container">
+        <h2 class="section-title">About Me</h2>
+        <p style="text-align: center; max-width: 800px; margin: auto;">
+            I am a chemical engineering student passionate about applying thermodynamic principles and computational methods to solve complex industrial challenges. From running numerical simulations for biological transport to hands-on lab experience with continuous reactor networks, I bridge the gap between theoretical math and practical chemical processes.
+        </p>
+    </section>
+
+    <section id="projects" class="container">
+        <h2 class="section-title">Academic & Technical Projects</h2>
+        <div class="grid">
+            
+            <div class="card">
+                <h3>Drug Transport Diffusion Modeling</h3>
+                <span class="tech-stack">Python | Numerical Methods | Mass Transfer</span>
+                <p><strong>The Challenge:</strong> Modeling the diffusion of a drug through muscle tissue over time.</p>
+                <p><strong>My Action:</strong> Wrote a Python script to compute the numerical solution of Fick’s second law of diffusion, mapping the concentration gradient and transport rate across specific tissue boundaries.</p>
+            </div>
+
+            <div class="card">
+                <h3>Distillation Column Stage Design</h3>
+                <span class="tech-stack">Thermodynamics | Separation Processes | Data Analysis</span>
+                <p><strong>The Challenge:</strong> Determining the optimal operating parameters for a binary distillation system.</p>
+                <p><strong>My Action:</strong> Utilized equilibrium data and the McCabe-Thiele method to calculate the minimum reflux ratio and determine the exact number of theoretical stages required for desired separation efficiency.</p>
+            </div>
+
+            <div class="card">
+                <h3>Continuous Reactor Network Setup</h3>
+                <span class="tech-stack">Reaction Engineering | Lab Equipment | PFDs</span>
+                <p><strong>The Challenge:</strong> Evaluating conversion rates in a multi-reactor system.</p>
+                <p><strong>My Action:</strong> Designed and physically set up a lab experiment connecting a Continuous Stirred-Tank Reactor (CSTR) followed by a Plug Flow Reactor (PFR) in series, monitoring reaction kinetics and residence time distribution.</p>
+            </div>
+
+        </div>
+    </section>
+
+    <section id="skills" class="container">
+        <h2 class="section-title">Core Competencies</h2>
+        <div class="skills-container">
+            <span class="skill-tag">Thermodynamics</span>
+            <span class="skill-tag">Mass Transfer</span>
+            <span class="skill-tag">Reaction Engineering</span>
+            <span class="skill-tag">Python Scripting</span>
+            <span class="skill-tag">Process Equipment Design</span>
+            <span class="skill-tag">FTIR Spectroscopy</span>
+            <span class="skill-tag">Industry 4.0 Concepts</span>
+            <span class="skill-tag">Solid Fuels Analysis</span>
+        </div>
+    </section>
+
+    <section id="contact" class="container" style="border-bottom: none; text-align: center;">
+        <h2 class="section-title">Let's Connect</h2>
+        <p>I am currently looking for summer internship opportunities in process engineering and R&D.</p>
+        <p>
+            <strong>Email:</strong> <a href="mailto:your.email@example.com">your.email@example.com</a><br>
+            <strong>LinkedIn:</strong> <a href="#">linkedin.com/in/yourprofile</a><br>
+            <strong>GitHub:</strong> <a href="#">github.com/yourusername</a>
+        </p>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 [Your Name]. Built for the future of Chemical Engineering.</p>
+    </footer>
+
+</body>
+</html>
